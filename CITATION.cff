@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Ngambay-French Neural Machine Translation (sba-Fr)"
+message: "If you use this dataset or code, please cite the paper below."
+type: software
+authors:
+  - family-names: "Toadoum Sari"
+    given-names: "Sakayo"
+  - family-names: "Fan"
+    given-names: "Angela"
+  - family-names: "Logamou Seknewna"
+    given-names: "Lema"
+repository-code: "https://github.com/Toadoum/Ngambay-French-Neural-Machine-Translation-sba_fr_v1-"
+url: "https://github.com/Toadoum/Ngambay-French-Neural-Machine-Translation-sba_fr_v1-"
+license: MIT
+keywords:
+  - machine translation
+  - low-resource languages
+  - Ngambay
+  - French
+  - African NLP
+  - Masakhane
+preferred-citation:
+  type: conference-paper
+  title: "Ngambay-French Neural Machine Translation (sba-Fr)"
+  authors:
+    - family-names: "Toadoum Sari"
+      given-names: "Sakayo"
+    - family-names: "Fan"
+      given-names: "Angela"
+    - family-names: "Logamou Seknewna"
+      given-names: "Lema"
+  collection-title: "Proceedings of the First Workshop on NLP Tools and Resources for Translation and Interpreting Applications (NLP4TIA), RANLP 2023"
+  year: 2023
+  url: "https://arxiv.org/abs/2308.13497"
+  identifiers:
+    - type: other
+      value: "arXiv:2308.13497"
+      description: arXiv preprint

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="sba-Fr — Ngambay-French neural machine translation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#141B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#A78BFA"/>
+    </marker>
+    <style>.t { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }</style>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+
+  <!-- translation motif: fr <-> sba -->
+  <g transform="translate(0,0)">
+    <rect x="946"  y="126" width="74" height="48" rx="12" fill="#1C2440" stroke="#7DD3FC" stroke-width="2"/>
+    <text class="t" x="983" y="156" fill="#DCE3F4" font-size="20" font-weight="700" text-anchor="middle">fr</text>
+    <rect x="1104" y="126" width="88" height="48" rx="12" fill="#1C2440" stroke="#A78BFA" stroke-width="2"/>
+    <text class="t" x="1148" y="156" fill="#DCE3F4" font-size="20" font-weight="700" text-anchor="middle">sba</text>
+    <line x1="1024" y1="142" x2="1100" y2="142" stroke="url(#accent)" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="1100" y1="160" x2="1024" y2="160" stroke="#A78BFA" stroke-width="1.6" stroke-dasharray="4 5" marker-end="url(#arrow)" opacity="0.6"/>
+  </g>
+
+  <!-- kicker -->
+  <text class="t" x="64" y="82" fill="#7DD3FC" font-size="16" font-weight="700" letter-spacing="2.5">RANLP 2023 · MASAKHANE · LOW-RESOURCE MT</text>
+
+  <!-- title -->
+  <text class="t" x="61" y="152" fill="#F2F5FB" font-size="66" font-weight="800">sba-Fr</text>
+
+  <!-- accent rule -->
+  <rect x="64" y="174" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- subtitle -->
+  <text class="t" x="64" y="214" fill="#AEB7CE" font-size="23" font-weight="500">Ngambay–French neural machine translation — the first parallel corpus &amp; baselines</text>
+
+  <!-- chips -->
+  <g class="t" font-size="16" font-weight="600">
+    <rect x="64"  y="262" width="82"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="105" y="285" fill="#DCE3F4" text-anchor="middle">M2M100</text>
+    <rect x="158" y="262" width="48"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="182" y="285" fill="#DCE3F4" text-anchor="middle">T5</text>
+    <rect x="218" y="262" width="70"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="253" y="285" fill="#DCE3F4" text-anchor="middle">ByT5</text>
+    <rect x="300" y="262" width="120" height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="360" y="285" fill="#DCE3F4" text-anchor="middle">~33k pairs</text>
+  </g>
+</svg>
