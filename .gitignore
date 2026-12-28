@@ -1,1 +1,28 @@
-Dataset/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+# R
+.Rhistory
+.RData
+# Training outputs / models / logs
+m2m100*/
+mt5*/
+t5*/
+byt5*/
+outputs/
+checkpoint-*/
+wandb/
+*.ckpt
+*.bin
+*.safetensors
+# Installers / envs (never commit these)
+Miniconda*.sh
+Anaconda*.sh
+.venv/
+venv/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
